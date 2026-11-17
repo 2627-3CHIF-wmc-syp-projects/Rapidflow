@@ -1,0 +1,88 @@
+@startmindmap ai-shortform-ad-generator
+<style>
+mindmapDiagram {
+  BackgroundColor white
+  node {
+    Padding 7
+    Margin 5
+    RoundCorner 14
+    FontSize 13
+    LineColor #94A3B8
+    LineThickness 1.5
+  }
+  rootNode {
+    BackgroundColor #0F172A
+    FontColor white
+    FontSize 20
+    FontStyle bold
+    Padding 14
+    RoundCorner 22
+  }
+  :depth(1) {
+    FontSize 15
+    FontStyle bold
+    Padding 10
+  }
+  :depth(2) {
+    BackgroundColor #F8FAFC
+  }
+  :depth(3) {
+    BackgroundColor white
+    FontSize 12
+    FontColor #475569
+  }
+  arrow {
+    LineColor #CBD5E1
+    LineThickness 1.5
+  }
+}
+</style>
+
+* AI Shortform\nAd Generator
+
+' ============ RIGHT: build the assets ============
+
+**[#BFDBFE] 1 · Brand Scan
+*** Paste website URL
+*** Logo · colors · fonts
+*** Products & USPs
+*** Target customer
+*** → saved as **Brand Kit**
+
+**[#BBF7D0] 2 · Asset Studio\n(stock image gen)
+*** Products
+*** Characters / avatars
+*** Scenes & locations
+*** → saved as reusable **Sets**
+
+**[#FDE68A] 3 · Image Gen
+*** Mix assets from Sets
+*** Swap / generate backgrounds
+*** Carousels & slideshows
+
+' ============ LEFT: make & ship the ads ============
+
+left side
+
+**[#FBCFE8] 4 · Video Gen
+*** Viral format templates
+**** UGC talking head
+**** Unboxing · before/after
+**** Street interview · POV
+*** Animation styles
+**** Pixar 3D · Lego · anime
+*** Auto voice, captions & edit
+
+**[#DDD6FE] 5 · Claude Agent
+*** Auto mode
+**** Finds trends & picks format
+**** Writes prompts & script
+**** Runs on a schedule
+*** Manual mode
+**** Prompt & edit yourself
+
+**[#FED7AA] 6 · Publish & Stats
+*** Post / schedule to\nTikTok · Insta · YT
+*** Performance → feeds Agent
+
+@endmindmap

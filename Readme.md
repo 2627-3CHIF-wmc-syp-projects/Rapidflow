@@ -175,12 +175,9 @@ The exact financial budget has not yet been determined. Therefore, free developm
 | Project concept and requirements are documented. | 01.12.2026 | Florian | 2–4 |
 | Landingpage finished & Onboarding(Brand Scan and Brand Kit can be used). | 22.12.2026 | Florian | 8-16 |
 | Users can generate and save images, products and characters. | 12.01.2027 | Florian | 5-10 |
-| Users can create templates and generate short-form videos using them. | 26.01.2027 | Florian | 6-12 |
-| The AI agent can edit generated videos. | 02.02.2026 | Florian | 5–10 |
-| Automatic and manual creation workflows are functional. | 09.02.2027 | Florian | 5–10 |
-| Finished videos can be exported and downloaded. | 16.02.2027 | Florian | 2–4 |
-| Main features have been tested and documented. | 23.02.2027 | Florian | 3–6 |
-| Final version is ready for presentation and can be demonstrated using a test account. | 30.02.2027 | Florian | 3–6 |
+| Users can create templates and generate short-form videos using them. | 12.02.2027 | Florian | 16-32 |
+| Main features have been tested and documented. | 19.02.2027 | Florian | 3–6 |
+| Final version is ready for presentation and can be demonstrated using a test account. | 02.03.2027 | Florian | 3–6 |
 
 ## 5. Technology
 

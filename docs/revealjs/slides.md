@@ -40,37 +40,6 @@ One sentence: Rapidflow helps small brands produce short-form video ads without 
 
 ---
 
-<span class="kicker">The problem</span>
-
-## Every video is made by hand
-
-<div class="flow">
-<div class="step"><b>Research</b>ideas & trends</div>
-<div class="arrow">→</div>
-<div class="step"><b>Script</b>concept & copy</div>
-<div class="arrow">→</div>
-<div class="step"><b>Assets</b>images, clips, product shots</div>
-<div class="arrow">→</div>
-<div class="step"><b>Film & edit</b>cut, captions, audio</div>
-<div class="arrow">→</div>
-<div class="step"><b>Review</b>quality & brand check</div>
-</div>
-
-<div class="equation" style="margin:0.9em 0 0.5em">
-<div class="term"><span class="v">5</span><span class="l">videos / week</span></div>
-<div class="op">×</div>
-<div class="term"><span class="v">3–5 h</span><span class="l">per video</span></div>
-<div class="op">=</div>
-<div class="term"><span class="v big" style="font-size:1.8em">15–25 h</span><span class="l">production work / week</span></div>
-</div>
-
-<p class="small muted">Small & mid-sized brands on TikTok, Instagram and YouTube often lack the people and budget for this. Figures are initial estimates, to be verified through interviews.</p>
-
-Note:
-Target users: marketing employees and managers at SMEs, plus UGC creators.
-
----
-
 <span class="kicker">The idea</span>
 
 ## One app for the whole video pipeline

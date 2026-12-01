@@ -230,7 +230,7 @@ Emphasise these are estimates – part of the plan is to validate them.
 
 - Small team, limited time and money
 - **Florian:** implementation, testing, documentation
-- Estimated effort: **33–66 h**
+- Estimated effort: **37–76 h**
 - Free tiers and low-cost services preferred
 
 </div>
@@ -249,15 +249,12 @@ Emphasise these are estimates – part of the plan is to validate them.
 ## Roadmap
 
 <div class="timeline">
-<div class="row past"><span class="date">24.11.2026</span><span class="dot"></span><span>Concept & requirements documented</span><span class="h">2–4 h</span></div>
-<div class="row now"><span class="date">01.12.2026</span><span class="dot"></span><span><strong>Brand Scan & Brand Kit usable</strong></span><span class="h">5–10 h</span></div>
-<div class="row"><span class="date">08.12.2026</span><span class="dot"></span><span>Generate & save images, products, characters</span><span class="h">3–6 h</span></div>
-<div class="row"><span class="date">15.12.2026</span><span class="dot"></span><span>Templates & short-form video generation</span><span class="h">5–10 h</span></div>
-<div class="row"><span class="date">29.12.2026</span><span class="dot"></span><span>AI agent can edit generated videos</span><span class="h">5–10 h</span></div>
-<div class="row"><span class="date">05.01.2027</span><span class="dot"></span><span>Automatic & manual workflows functional</span><span class="h">5–10 h</span></div>
-<div class="row"><span class="date">12.01.2027</span><span class="dot"></span><span>Export & download finished videos</span><span class="h">2–4 h</span></div>
-<div class="row"><span class="date">19.01.2027</span><span class="dot"></span><span>Main features tested & documented</span><span class="h">3–6 h</span></div>
-<div class="row final"><span class="date">26.01.2027</span><span class="dot"></span><span><strong>Final version, demo with test account</strong></span><span class="h">3–6 h</span></div>
+<div class="row now"><span class="date">01.12.2026</span><span class="dot"></span><span><strong>Concept & requirements documented</strong></span><span class="h">2–4 h</span></div>
+<div class="row"><span class="date">22.12.2026</span><span class="dot"></span><span>Landing page & onboarding (Brand Scan, Brand Kit)</span><span class="h">8–16 h</span></div>
+<div class="row"><span class="date">12.01.2027</span><span class="dot"></span><span>Generate & save images, products, characters</span><span class="h">5–10 h</span></div>
+<div class="row"><span class="date">12.02.2027</span><span class="dot"></span><span>Templates & short-form video generation</span><span class="h">16–32 h</span></div>
+<div class="row"><span class="date">19.02.2027</span><span class="dot"></span><span>Main features tested & documented</span><span class="h">3–6 h</span></div>
+<div class="row final"><span class="date">02.03.2027</span><span class="dot"></span><span><strong>Final version, demo with test account</strong></span><span class="h">3–6 h</span></div>
 </div>
 
 ---

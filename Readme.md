@@ -164,7 +164,7 @@ The main expected expenses are:
 - **Database:** Costs for storing user accounts, brand information and projects.
 - **Other services:** Potential costs for additional APIs and development tools.
 
-The available development effort is estimated at approximately 33–66 hours based on the milestone estimates.
+The available development effort is estimated at approximately 37-76 hours based on the milestone estimates.
 
 The exact financial budget has not yet been determined. Therefore, free development tiers and low-cost services will be preferred wherever possible. Paid services will only be used when necessary and within the available budget.
 

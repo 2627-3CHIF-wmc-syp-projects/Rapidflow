@@ -2,6 +2,7 @@
 # Rapidflow – The AI Marketing Agent for Brands
 
 Rapidflow is an AI marketing agent that learns about brands, analyzes competitors, creates advertisements and organic content, and helps companies improve their marketing performance.
+Project Proposal: https://2627-3chif-wmc-syp-projects.github.io/Rapidflow/
 
 ## 1. Initial Situation
 
